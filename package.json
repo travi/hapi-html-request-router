@@ -41,7 +41,7 @@
     "@travi/eslint-config-travi": "1.8.8",
     "chai": "6.3.0",
     "commitlint-config-travi": "1.4.74",
-    "cz-conventional-changelog": "5.0.0",
+    "cz-conventional-changelog": "5.0.1",
     "greenkeeper-lockfile": "1.15.1",
     "husky": "9.1.7",
     "markdownlint-cli": "0.50.1",
